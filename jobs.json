@@ -1,1 +1,533 @@
-[]
+[
+  {
+    "url": "https://www.softlead.ro/cariere/intern-junior-developer",
+    "title": "Intern Junior Developer (3 luni) @ Softlead (Hybrid, București- zona Cotroceni)",
+    "company": "SOFTLEAD MARKETPLACE S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.124Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "gandire matematica"
+    ],
+    "matchPercentage": 98,
+    "reason": "Intern Junior Developer plătit, 3 luni, pentru studenți la profil tehnic inclusiv Automatică, cu mentorat."
+  },
+  {
+    "url": "https://www.softlead.ro/cariere/junior-software-developer",
+    "title": "Junior Software Developer (Hybrid, București - zona Cotroceni)",
+    "company": "SOFTLEAD MARKETPLACE S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.124Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 95,
+    "reason": "Junior Software Developer adresat explicit studenților la Automatică, cu domeniu și nivel perfect potrivite."
+  },
+  {
+    "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8464373",
+    "title": "Software Engineering Internship Bucharest",
+    "company": "BEARINGPOINT SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.494Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "rationament tehnologic"
+    ],
+    "matchPercentage": 95,
+    "reason": "Stagiu de dezvoltare software pe stack SAP, cu sarcini direct din ciclul de viață al produsului, la nivel de internship."
+  },
+  {
+    "url": "https://holisun.com/cariere/program-internship",
+    "title": "Program Internship",
+    "company": "HOLISUN SRL",
+    "location": [
+      "Baia Mare",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.576Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "rationament tehnologic"
+    ],
+    "matchPercentage": 92,
+    "reason": "Internship de dezvoltare software, web și data warehouse, aliniat direct competențelor mele tehnice."
+  },
+  {
+    "url": "https://www.fiveplus.ro/en/company/careers/front-end-medium-level",
+    "title": "Front-End – medium level",
+    "company": "FIVEPLUS SOLUTIONS SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.580Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "rationament tehnologic"
+    ],
+    "matchPercentage": 88,
+    "reason": "Dezvoltare front-end adresată absolvenților fără experiență, domeniu software direct și nivel entry-level."
+  },
+  {
+    "url": "https://monefy.ro/careers/full-stack-developer",
+    "title": "Full-Stack Developer (Python + React) Technology Romania (remote) Full-time View role →",
+    "company": "MONEFY BUSINESS S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.529Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "rationament tehnologic"
+    ],
+    "matchPercentage": 88,
+    "reason": "Dezvoltare full-stack Python/React cu cel puțin un an experiență și mentorat din partea CTO, nivel junior."
+  },
+  {
+    "url": "https://www.edurom.ro/jobs/machine-learning-engineer-romania",
+    "title": "Machine Learning Engineer Cluj Remote from Romania Mid Closed More Details",
+    "company": "EDUROM SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.107Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 88,
+    "reason": "Rolul Mid de Machine Learning Engineer din Cluj se potrivește direct cu competențele tehnice și cu nivelul acceptat."
+  },
+  {
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
+    "title": "Consultant Fonduri Europene Junior",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.547Z",
+    "status": "scraped",
+    "tags": [
+      "gestionare proiecte",
+      "redactare rapoarte"
+    ],
+    "matchPercentage": 88,
+    "reason": "Rolul Junior de consultant fonduri europene folosește direct planificarea proiectelor și redactarea rapoartelor, la nivelul potrivit."
+  },
+  {
+    "url": "https://www.sostenia.ro/jobs/ai-data-engineer-138",
+    "title": "AI Data Engineer",
+    "company": "SOSTENIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.921Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "gandire matematica"
+    ],
+    "matchPercentage": 85,
+    "reason": "Data Engineering cu Python, SQL si ETL/ELT se potriveste direct cu analiza software si competentele digitale, iar nivelul de ~3 ani e acceptabil ca mid."
+  },
+  {
+    "url": "https://apply.workable.com/j/FACE37AC40",
+    "title": "Manual QA Engineer (Mid-Level)",
+    "company": "SEDONA DIGITAL S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T15:17:30.093Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "rationament tehnologic"
+    ],
+    "matchPercentage": 85,
+    "reason": "Inginer QA manual la nivel mid în servicii IT, cu sarcini din ciclul de testare software, nivel acceptat."
+  },
+  {
+    "url": "https://nextus.ro/en/careers/laravel-and-vuejs-developer-part-time-project-based",
+    "title": "Programator Laravel si Vue.JS (part-time/project based)",
+    "company": "NEXTUS SOLUTIONS SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.551Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "rationament tehnologic"
+    ],
+    "matchPercentage": 85,
+    "reason": "Dezvoltare și mentenanță software Laravel/Vue, fără cerințe de senior, potrivită pentru un student sau junior."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3452514",
+    "title": "OPERATOR INTRODUCERE, VALIDARE SI PRELUCRARE DATE",
+    "company": "C&amp;A CONNECT SRL",
+    "location": [
+      "Botoșani",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.567Z",
+    "status": "scraped",
+    "tags": [
+      "dezvoltare software",
+      "competențe digitale"
+    ],
+    "matchPercentage": 85,
+    "reason": "Deși titlul este de operator, atribuțiile sunt de dezvoltare software junior în PHP/Java, HTML/CSS/JavaScript și MySQL, cu sub 3 ani experiență."
+  },
+  {
+    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Cluj-Napoca/Data-Management---Integration-Specialist---Manufacturing_R00365797",
+    "title": "Data Management &amp; Integration Specialist – Manufacturing",
+    "company": "BESTJOBS RECRUTARE SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.112Z",
+    "status": "scraped",
+    "tags": [
+      "competențe digitale",
+      "TIC"
+    ],
+    "matchPercentage": 80,
+    "reason": "Managementul și integrarea datelor folosesc direct competențele mele digitale și tehnologice, iar cerința de 2+ ani se încadrează la nivel mid."
+  },
+  {
+    "url": "https://apply.workable.com/j/06BAF3AE3A",
+    "title": "Data Scientist",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.545Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 80,
+    "reason": "Pozitie de Data Scientist la Cluj, domeniu analitic si IT direct, cu gandire matematica si competente digitale, fara restrictie de senior in anunt."
+  },
+  {
+    "url": "https://www.sostenia.ro/jobs/sap-abap-developer-55",
+    "title": "SAB ABAP Developer",
+    "company": "SOSTENIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.921Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 78,
+    "reason": "Developer SAP ABAP în analiză și dezvoltare software, fără cerințe de nivel senior în anunț."
+  },
+  {
+    "url": "https://codertal.ro/careers/machine-learning-engineer-remote-european-union-b2b-contract",
+    "title": "Machine Learning Engineer (Remote, European Union) – B2B Contract",
+    "company": "CODERTAL S.R.L.",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.121Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 78,
+    "reason": "Ingineria ML folosește direct gândirea matematică și competențele digitale, fără un nivel senior explicitat."
+  },
+  {
+    "url": "https://codertal.ro/careers/deep-learning-engineer-remote-european-union-b2b-contract",
+    "title": "Deep Learning Engineer (Remote, European Union) – B2B Contract",
+    "company": "CODERTAL S.R.L.",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.121Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 76,
+    "reason": "Ingineria Deep Learning valorifică gândirea matematică și rationamentul tehnologic, fără cerințe de senioriat explicitate."
+  },
+  {
+    "url": "https://www.edurom.ro/jobs/data-engineer-remote-romania",
+    "title": "Data Engineer",
+    "company": "EDUROM SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.106Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "gandire matematica"
+    ],
+    "matchPercentage": 75,
+    "reason": "Data engineering cu Python, SQL si pipeline-uri ETL este domeniu IT direct, iar eticheta Mid Senior accepta si candidati mid."
+  },
+  {
+    "url": "https://mercury.ro/career/full-empoyment/statistician-data-scientist",
+    "title": "Statistician, Data Scientist",
+    "company": "MERCURY RESEARCH SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.092Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 75,
+    "reason": "Statistica si data science folosesc gandirea matematica si competentele digitale, desi anuntul accepta si profil de marketing, fara cerinte de senioritate."
+  },
+  {
+    "url": "https://monefy.ro/careers/it-support-specialist",
+    "title": "IT Support Specialist Technology Brașov, Romania (hybrid) Full-time View role →",
+    "company": "MONEFY BUSINESS S.R.L.",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.529Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "rationament tehnologic"
+    ],
+    "matchPercentage": 75,
+    "reason": "Suport IT pentru utilizatori, software și rapoarte automate, la nivel entry/junior în domeniul IT."
+  },
+  {
+    "url": "https://jobs.lever.co/qualysoft/fcb5aaf2-e32c-4a68-813d-49dbf4507163",
+    "title": "Full-Stack Developer (Kotlin)",
+    "company": "QUALYSOFT INFORMATION TECHNOLOGY SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.915Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 72,
+    "reason": "Full-Stack Developer Kotlin, domeniu software direct, fără menționare explicită a unui nivel senior."
+  },
+  {
+    "url": "https://monefy.ro/careers/innovation-intern",
+    "title": "Innovation Intern Innovation Brașov, Romania (on-site) Full-time View role →",
+    "company": "MONEFY BUSINESS S.R.L.",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.529Z",
+    "status": "scraped",
+    "tags": [
+      "planificare proiecte",
+      "competente digitale"
+    ],
+    "matchPercentage": 72,
+    "reason": "Internat în inovare cu analiză de date, rapoarte și coordonare de sarcini, nivel potrivit pentru student."
+  },
+  {
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
+    "title": "Consultant Fonduri Europene",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.547Z",
+    "status": "scraped",
+    "tags": [
+      "gestionare proiecte",
+      "redactare rapoarte"
+    ],
+    "matchPercentage": 72,
+    "reason": "Elaborarea de proiecte și dosare de finanțare folosește gestionarea proiectelor și redactarea rapoartelor, la un nivel apropiat de mid."
+  },
+  {
+    "url": "https://www.entex.ro/jobs/junior-it-help-desk-technician",
+    "title": "JUNIOR IT HELP DESK TECHNICIAN",
+    "company": "ENTEX LOGIC SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.536Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "TIC"
+    ],
+    "matchPercentage": 70,
+    "reason": "Poziție Junior IT Help Desk în domeniul IT, nivel potrivit, deși implică suport tehnic mai mult decât dezvoltare."
+  },
+  {
+    "url": "https://jobs.lever.co/qualysoft/3d1c5eed-a669-427c-bab4-9caec75a1e9a",
+    "title": "PHP GO Developer - E-commerce",
+    "company": "QUALYSOFT INFORMATION TECHNOLOGY SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.915Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 70,
+    "reason": "Developer PHP/Go pentru e-commerce, domeniu software direct, cu metodologie Agile și nivel nedeterminat ca senior."
+  },
+  {
+    "url": "https://jobs.lever.co/qualysoft/0a680c50-968e-44a0-870a-374692af6a56",
+    "title": "Visual Basic Developer",
+    "company": "QUALYSOFT INFORMATION TECHNOLOGY SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.915Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 70,
+    "reason": "Visual Basic Developer pentru mentenanța aplicațiilor, domeniu software direct și nivel apropiat de mid."
+  },
+  {
+    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
+    "title": "Analist Date ESG",
+    "company": "CARMISTIN AGRI S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.540Z",
+    "status": "scraped",
+    "tags": [
+      "documentare",
+      "redactare rapoarte"
+    ],
+    "matchPercentage": 70,
+    "reason": "Analiza datelor ESG valorifică documentarea pe platforme și redactarea rapoartelor, iar nivelul este de început de carieră."
+  },
+  {
+    "url": "https://www.vonconsulting.ro/ro/jobs/pim-administrator-coordinator-product-data-specialist",
+    "title": "PIM administrator/coordinator (Product Data Specialist)",
+    "company": "VON CONSULTING SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.551Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "documentare"
+    ],
+    "matchPercentage": 68,
+    "reason": "Rol acceptat junior-to-senior de specialist date produs în sistemul PIM Stibo STEP, care folosește competențe digitale și documentare pe platforme electronice de specialitate."
+  },
+  {
+    "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8795213",
+    "title": "SAP SD Consultant with German Brașov, Bucharest, Cluj-Napoca, Iași, Sibiu, Timișoara",
+    "company": "BEARINGPOINT SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.899Z",
+    "status": "scraped",
+    "tags": [
+      "interpretare critica",
+      "limbi straine"
+    ],
+    "matchPercentage": 66,
+    "reason": "Consulting SAP SD cu analiză de procese, specificații pentru dezvoltare și limba germană, fără cerințe explicite de nivel senior."
+  },
+  {
+    "url": "https://www.educatieprivata.ro/cariere/little-london-international-academy-isi-mareste-echipa",
+    "title": "Little London International Academy își mărește echipa",
+    "company": "EDUCATIE PRIVATA SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.562Z",
+    "status": "scraped",
+    "tags": [
+      "competențe digitale",
+      "TIC"
+    ],
+    "matchPercentage": 65,
+    "reason": "Predarea cursurilor de informatică pentru gimnaziu și liceu folosește parțial competențele mele digitale și de TIC într-un cadru educațional internațional."
+  }
+]
