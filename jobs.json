@@ -1,57 +1,74 @@
 [
   {
-    "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8464373",
-    "title": "Software Engineering Internship Bucharest",
-    "company": "BEARINGPOINT SRL",
+    "url": "https://www.softlead.ro/cariere/junior-software-developer",
+    "title": "Junior Software Developer (Hybrid, București - zona Cotroceni)",
+    "company": "SOFTLEAD MARKETPLACE S.R.L.",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.832Z",
+    "date": "2026-12-05T07:33:56.712Z",
     "status": "scraped",
     "tags": [
-      "competente digitale",
-      "rationament tehnologic"
+      "competențe digitale",
+      "gândire tehnologică"
     ],
-    "matchPercentage": 90,
-    "reason": "Internship în inginerie software cu tehnologii SAP, nivel și domeniu direct potrivite."
+    "matchPercentage": 92,
+    "reason": "Poziție junior pentru student sau absolvent tehnic, cu sarcini directe de dezvoltare software."
   },
   {
-    "url": "https://dakai.ro/jobs/detail/programator-junior-4",
-    "title": "Programator Junior",
-    "company": "DAKAI SOFT SRL",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.030Z",
-    "status": "scraped",
-    "tags": [
-      "rationament tehnologic",
-      "competente digitale"
-    ],
-    "matchPercentage": 88,
-    "reason": "Programator junior pentru aplicații Odoo, cu sarcini directe de dezvoltare software și nivel potrivit."
-  },
-  {
-    "url": "https://harrison.ro/cariere/job/full-stak-developer",
-    "title": "Full-Stack Developer",
-    "company": "HARRISON CONSULTING &amp; MANAGEMENT SRL",
+    "url": "https://www.softlead.ro/cariere/intern-junior-developer",
+    "title": "Intern Junior Developer (3 luni) @ Softlead (Hybrid, București- zona Cotroceni)",
+    "company": "SOFTLEAD MARKETPLACE S.R.L.",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.955Z",
+    "date": "2026-12-05T07:33:56.712Z",
+    "status": "scraped",
+    "tags": [
+      "competențe digitale",
+      "gândire tehnologică"
+    ],
+    "matchPercentage": 92,
+    "reason": "Internship junior developer pentru studenți sau absolvenți tehnici, cu activități directe de programare."
+  },
+  {
+    "url": "https://jobs.borgdesign.ro/#pos_2",
+    "title": "Junior Web Developer",
+    "company": "BORG DESIGN SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:27:44.675Z",
     "status": "scraped",
     "tags": [
       "dezvoltare software",
-      "analiză software"
+      "competente digitale"
+    ],
+    "matchPercentage": 87,
+    "reason": "Dezvoltare web .NET pentru nivel junior, potrivire directa pe dezvoltare software."
+  },
+  {
+    "url": "https://robonnement.ro/careers/backend-web-developer",
+    "title": "Backend Web Developer",
+    "company": "ROBONNEMENT ROMANIA S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-05T07:33:56.713Z",
+    "status": "scraped",
+    "tags": [
+      "competențe digitale",
+      "gândire tehnologică"
     ],
     "matchPercentage": 85,
-    "reason": "Full-Stack Developer corespunde direct dezvoltării software, iar nivelul nu este indicat ca senior."
+    "reason": "Dezvoltator backend cu Laravel, potrivire directă pe dezvoltare software la nivel mid, cu 2 ani experiență."
   },
   {
     "url": "https://holisun.com/cariere/program-internship",
@@ -65,47 +82,11 @@
     "date": "2026-12-03T17:59:31.959Z",
     "status": "scraped",
     "tags": [
-      "competente digitale",
-      "rationament tehnologic"
-    ],
-    "matchPercentage": 85,
-    "reason": "Internship în dezvoltare software, web development și data warehouse, direct relevant pentru profilul tău."
-  },
-  {
-    "url": "https://www.awebdesign.ro/job/programator-php-junior",
-    "title": "Programator PHP Junior",
-    "company": "AWEB DESIGN SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.024Z",
-    "status": "scraped",
-    "tags": [
-      "competente digitale",
-      "rationament tehnologic"
-    ],
-    "matchPercentage": 85,
-    "reason": "Rol junior de dezvoltare web PHP/MySQL, aliniat direct domeniului software."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3452514",
-    "title": "OPERATOR INTRODUCERE, VALIDARE SI PRELUCRARE DATE",
-    "company": "C&amp;A CONNECT SRL",
-    "location": [
-      "Botoșani",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.933Z",
-    "status": "scraped",
-    "tags": [
       "dezvoltare software",
-      "baze de date"
+      "competente digitale"
     ],
-    "matchPercentage": 82,
-    "reason": "Desi titlul e de operator, sarcinile reale sunt dezvoltare software PHP/Java, HTML/CSS/JS si MySQL, nivel entry."
+    "matchPercentage": 85,
+    "reason": "Internship in dezvoltare software, web development si data warehouse, potrivire directa pe domeniu si nivel."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3447976",
@@ -119,45 +100,11 @@
     "date": "2026-12-03T17:59:31.933Z",
     "status": "scraped",
     "tags": [
-      "dezvoltare software",
-      "baze de date"
-    ],
-    "matchPercentage": 82,
-    "reason": "Desi titlul e de operator, sarcinile reale sunt dezvoltare software PHP/Java, HTML/CSS/JS si MySQL, nivel entry."
-  },
-  {
-    "url": "https://www.fiveplus.ro/en/company/careers/front-end-medium-level",
-    "title": "Front-End – medium level",
-    "company": "FIVEPLUS SOLUTIONS SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.981Z",
-    "status": "scraped",
-    "tags": [
       "competente digitale",
       "rationament tehnologic"
     ],
-    "matchPercentage": 80,
-    "reason": "Rol front-end pentru absolvenți fără experiență, în domeniul dezvoltării software."
-  },
-  {
-    "url": "https://cariere.expressoft.ro/jobs/5733573-quality-assurance-support-specialist",
-    "title": "Quality Assurance &amp; Support Specialist",
-    "company": "EXPRESSOFT TECHNOLOGY SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.929Z",
-    "status": "scraped",
-    "tags": [
-      "competente digitale",
-      "rationament tehnologic"
-    ],
-    "matchPercentage": 78,
-    "reason": "Testare manuală și suport tehnic avansat pentru aplicații software, nivel mid, în dezvoltare software."
+    "matchPercentage": 85,
+    "reason": "Desi titlul sugereaza introducere de date, sarcinile reale sunt dezvoltare software in PHP/Java, HTML/CSS/JS si MySQL, potrivite nivelului entry-level."
   },
   {
     "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8465541",
@@ -171,118 +118,11 @@
     "date": "2026-12-03T17:59:31.832Z",
     "status": "scraped",
     "tags": [
-      "management proiecte",
-      "planificare proiecte"
+      "management de proiecte",
+      "analiza software"
     ],
-    "matchPercentage": 75,
-    "reason": "Internship în product ownership/project management, potrivit pentru planificarea și gestionarea proiectelor."
-  },
-  {
-    "url": "https://apply.workable.com/j/06BAF3AE3A",
-    "title": "Data Scientist",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.049Z",
-    "status": "scraped",
-    "tags": [
-      "gandire matematica",
-      "competente digitale"
-    ],
-    "matchPercentage": 75,
-    "reason": "Data Scientist la companie tech în Cluj, domeniu IT direct relevant pentru un student AC."
-  },
-  {
-    "url": "https://www.globaldev.ro/cariere/job-wordpress-developer",
-    "title": "Job Wordpress Developer",
-    "company": "GLOBALDEV IT S.R.L.",
-    "location": [
-      "Craiova",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.993Z",
-    "status": "scraped",
-    "tags": [
-      "competente digitale",
-      "rationament tehnologic"
-    ],
-    "matchPercentage": 74,
-    "reason": "Dezvoltare web WordPress, domeniu software, nivel compatibil junior/mid."
-  },
-  {
-    "url": "https://cariere.expressoft.ro/jobs/5450625-customer-support-specialist",
-    "title": "Customer Support Specialist",
-    "company": "EXPRESSOFT TECHNOLOGY SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.929Z",
-    "status": "scraped",
-    "tags": [
-      "competente digitale",
-      "rationament tehnologic"
-    ],
-    "matchPercentage": 70,
-    "reason": "Implementare și suport tehnic software/hardware, nivel entry pentru studenți sau absolvenți."
-  },
-  {
-    "url": "https://apply.workable.com/j/7A964D1FBB",
-    "title": "Java Software Engineer | Garmin Connect Team",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.050Z",
-    "status": "scraped",
-    "tags": [
-      "competente digitale",
-      "gandire tehnologica"
-    ],
-    "matchPercentage": 70,
-    "reason": "Dezvoltare software Java la nivel potrivit, parțial acoperită de competențele digitale și raționamentul tehnologic."
-  },
-  {
-    "url": "https://apply.workable.com/j/B70B20AF1D",
-    "title": "Java Software Engineer | Marine Cloud",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.050Z",
-    "status": "scraped",
-    "tags": [
-      "competente digitale",
-      "gandire tehnologica"
-    ],
-    "matchPercentage": 70,
-    "reason": "Dezvoltare software Java pentru Marine Cloud, potrivire parțială pe software și competențe digitale."
-  },
-  {
-    "url": "https://monefy.ro/careers/it-support-specialist",
-    "title": "IT Support Specialist Technology Brașov, Romania Full-time",
-    "company": "MONEFY BUSINESS S.R.L.",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.957Z",
-    "status": "scraped",
-    "tags": [
-      "competente digitale",
-      "rationament tehnologic"
-    ],
-    "matchPercentage": 68,
-    "reason": "Suport IT tehnic și automatizări, în domeniul IT, la un nivel compatibil cu mid."
+    "matchPercentage": 82,
+    "reason": "Internship in product management si project delivery pe tech stack SAP, potrivit domeniului si nivelului."
   },
   {
     "url": "https://monefy.ro/careers/full-stack-developer",
@@ -295,117 +135,170 @@
     "date": "2026-12-03T17:59:31.957Z",
     "status": "scraped",
     "tags": [
-      "competente digitale",
-      "gandire tehnologica"
+      "dezvoltare software",
+      "competente digitale"
     ],
-    "matchPercentage": 68,
-    "reason": "Dezvoltare full-stack Python/React cu minimum un an experiență, potrivire parțială pe software."
+    "matchPercentage": 82,
+    "reason": "Dezvoltare full-stack Python/React, domeniu software direct, nivel mid (1 an)."
   },
   {
-    "url": "https://www.entex.ro/jobs/junior-it-help-desk-technician",
-    "title": "JUNIOR IT HELP DESK TECHNICIAN",
-    "company": "ENTEX LOGIC SRL",
+    "url": "https://www.softlead.ro/cariere/software-developer",
+    "title": "Software Developer",
+    "company": "SOFTLEAD MARKETPLACE S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T07:33:56.712Z",
+    "status": "scraped",
+    "tags": [
+      "competențe digitale",
+      "gândire tehnologică"
+    ],
+    "matchPercentage": 80,
+    "reason": "Dezvoltare software direct pe PHP/Symfony, iar cei 3 ani minim se încadrează la limita nivelului mid acceptat."
+  },
+  {
+    "url": "https://jobs.borgdesign.ro/#pos_7",
+    "title": "Junior Developer AI",
+    "company": "BORG DESIGN SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:27:44.675Z",
+    "status": "scraped",
+    "tags": [
+      "dezvoltare software",
+      "competente digitale"
+    ],
+    "matchPercentage": 80,
+    "reason": "Dezvoltator junior .NET/AI cu sarcini de implementare software, nivel potrivit."
+  },
+  {
+    "url": "https://apply.workable.com/j/FACE37AC40",
+    "title": "Manual QA Engineer (Mid-Level)",
+    "company": "SEDONA DIGITAL S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.988Z",
+    "date": "2026-12-04T14:32:14.694Z",
     "status": "scraped",
     "tags": [
-      "competente digitale",
-      "rationament tehnologic"
+      "testare software",
+      "competente digitale"
     ],
-    "matchPercentage": 66,
-    "reason": "Help desk IT junior, suport tehnic și depanare, nivel entry."
+    "matchPercentage": 80,
+    "reason": "Manual QA mid-level in testare software, domeniu si nivel potrivite."
   },
   {
-    "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T5680962",
-    "title": "SAP Transportation Management Bucharest",
-    "company": "BEARINGPOINT SRL",
+    "url": "https://www.fiveplus.ro/en/company/careers/front-end-medium-level",
+    "title": "Front-End – medium level",
+    "company": "FIVEPLUS SOLUTIONS SRL",
     "location": [
-      "București",
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.981Z",
+    "status": "scraped",
+    "tags": [
+      "dezvoltare software",
+      "competente digitale"
+    ],
+    "matchPercentage": 80,
+    "reason": "Dezvoltare front-end nivel mediu, potrivire pe dezvoltare web."
+  },
+  {
+    "url": "https://www.iservices.ro/en/jobs/web-developer",
+    "title": "Web Developer",
+    "company": "ISERVICES S.R.L.",
+    "location": [
+      "Brașov",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.829Z",
+    "date": "2026-12-04T18:52:06.445Z",
     "status": "scraped",
     "tags": [
       "competențe digitale",
-      "documentare"
+      "gândire tehnologică"
     ],
-    "matchPercentage": 65,
-    "reason": "Consultant SAP Transportation Management, domeniu IT parțial potrivit, dar orientat pe suport logistic și SAP TM."
+    "matchPercentage": 78,
+    "reason": "Dezvoltare web directă, nivel non-senior cu minim 3 ani, acceptabil la limita nivelului mid."
   },
   {
-    "url": "https://mercury.ro/career/full-empoyment/statistician-data-scientist",
-    "title": "Statistician, Data Scientist",
-    "company": "MERCURY SERVICE SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.052Z",
-    "status": "scraped",
-    "tags": [
-      "gandire matematica",
-      "competente digitale"
-    ],
-    "matchPercentage": 65,
-    "reason": "Rol de statistician/data scientist în IT, potrivire parțială pe gândire matematică și date."
-  },
-  {
-    "url": "https://www.sostenia.ro/jobs/ai-data-engineer-138",
-    "title": "AI Data Engineer",
-    "company": "SOSTENIA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.948Z",
-    "status": "scraped",
-    "tags": [
-      "competente digitale",
-      "gandire matematica"
-    ],
-    "matchPercentage": 65,
-    "reason": "AI Data Engineer cu Python/SQL, domeniu IT relevant, deși cere exact 3 ani experiență la limită."
-  },
-  {
-    "url": "https://baboon.ro/cariera-baboon/full-stack-developer",
-    "title": "FULL STACK DEVELOPER",
-    "company": "BABOON SOFTWARE S.R.L.",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
+    "title": "Working Student – Technical Project Administration",
+    "company": "ROBERT BOSCH SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.996Z",
+    "date": "2026-12-04T14:35:34.203Z",
     "status": "scraped",
     "tags": [
-      "competente digitale",
-      "gandire tehnologica"
+      "management proiecte",
+      "planificare proiecte"
     ],
-    "matchPercentage": 65,
-    "reason": "Dezvoltare full-stack PHP/JavaScript, potrivire parțială pe software și competențe digitale."
+    "matchPercentage": 78,
+    "reason": "Administrare de proiecte tehnice folosind direct metodologii de planificare, management al schimbarilor si gestionare a livrabilelor."
   },
   {
-    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
-    "title": "Consultant Fonduri Europene",
-    "company": "NEOTRUST LAND S.R.L.",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165000670-data-engineer",
+    "title": "Data Engineer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "dezvoltare software",
+      "competente digitale"
+    ],
+    "matchPercentage": 78,
+    "reason": "Data Engineer nivel intermediate cu Python/PySpark, domeniu software/date direct."
+  },
+  {
+    "url": "https://apply.workable.com/j/06BAF3AE3A",
+    "title": "Data Scientist",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T18:52:06.406Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "analiza software"
+    ],
+    "matchPercentage": 72,
+    "reason": "Data Scientist foloseste direct gandirea matematica, rationamentul tehnologic si dezvoltarea software, nivel compatibil cu junior/mid."
+  },
+  {
+    "url": "https://webgyland.ro/cariere/wordpress-developer",
+    "title": "WordPress Developer",
+    "company": "WEBGY LAND S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:32.062Z",
+    "date": "2026-12-05T01:59:48.786Z",
     "status": "scraped",
     "tags": [
-      "gestionare proiecte",
-      "redactare rapoarte"
+      "competențe digitale",
+      "gândire tehnologică"
     ],
-    "matchPercentage": 65,
-    "reason": "Elaborarea si gestionarea proiectelor de finantare folosesc partial competentele de management de proiect si redactare."
+    "matchPercentage": 70,
+    "reason": "Dezvoltare web WordPress este în domeniul software, dar nivelul nu este explicit precizat."
   },
   {
     "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
@@ -421,30 +314,171 @@
       "management proiecte",
       "redactare rapoarte"
     ],
-    "matchPercentage": 64,
-    "reason": "Elaborare și verificare proiecte de finanțare, nivel junior, apropiat de managementul proiectelor."
+    "matchPercentage": 70,
+    "reason": "Rol junior de elaborare proiecte si dosare de finantare, care foloseste direct planificarea si gestionarea proiectelor si redactarea de rapoarte."
   },
   {
-    "url": "https://www.globaldev.ro/cariere/job-configurator-wordpress",
-    "title": "Job Configurator Wordpress",
-    "company": "GLOBALDEV IT S.R.L.",
+    "url": "https://seniorsoftware.ro/cariere/administrator-it",
+    "title": "Administrator IT",
+    "company": "SENIOR SOFTWARE AGENCY SRL",
     "location": [
-      "Craiova",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.993Z",
+    "date": "2026-12-04T06:32:55.479Z",
     "status": "scraped",
     "tags": [
       "competente digitale",
-      "creativitate"
+      "TIC"
     ],
-    "matchPercentage": 62,
-    "reason": "Configurare site-uri WordPress, competențe digitale aplicate, nivel entry/junior."
+    "matchPercentage": 68,
+    "reason": "Administrare IT (servere, retea, Azure, SQL) se incadreaza in domeniul IT si foloseste competentele digitale si TIC."
   },
   {
-    "url": "https://monefy.ro/careers/innovation-intern",
-    "title": "Innovation Intern Innovation Brașov, Romania Full-time",
+    "url": "https://seniorsoftware.ro/cariere/laravel-web-developer",
+    "title": "Job Laravel Web Developer",
+    "company": "SENIOR SOFTWARE AGENCY SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T06:32:55.479Z",
+    "status": "scraped",
+    "tags": [
+      "dezvoltare software",
+      "competente digitale"
+    ],
+    "matchPercentage": 68,
+    "reason": "Dezvoltare web Laravel, domeniu software direct relevant, fără cerință de senior."
+  },
+  {
+    "url": "https://webgyland.ro/cariere/stagiu-de-practica",
+    "title": "Stagiu de practică",
+    "company": "WEBGY LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-05T01:59:48.786Z",
+    "status": "scraped",
+    "tags": [
+      "dezvoltare software",
+      "competente digitale"
+    ],
+    "matchPercentage": 66,
+    "reason": "Stagiu de practică în dezvoltare web și DevOps, nivel de internship potrivit."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2",
+    "title": "Specialist Administrare Retele Industriale (OT)",
+    "company": "E-INFRA S.A.",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:40:22Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "rationament tehnologic"
+    ],
+    "matchPercentage": 65,
+    "reason": "Administrare rețele industriale OT este un rol tehnic IT/automatizări potrivit parțial, fără cerință explicită de experiență."
+  },
+  {
+    "url": "https://careers.metro.digital/job/working-student-intern-digital-transformation-office-change-and-communications-m-f-d-in-schlueterstrasse-5-duesseldorf-jid-35412",
+    "title": "Working Student / Intern, Digital Transformation Office – Change &amp; Communications (m/f/d)",
+    "company": "METRO DIGITAL ROMANIA S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:17:31.843Z",
+    "status": "scraped",
+    "tags": [
+      "management de proiecte",
+      "competente digitale"
+    ],
+    "matchPercentage": 65,
+    "reason": "Internship in digital transformation cu coordonare de proiecte si comunicare, potrivire partiala cu competentele de management de proiecte si digitale."
+  },
+  {
+    "url": "https://cariere.auchan.ro/job/tehnician-suport-l2-junior-contract-2-ani-283321",
+    "title": "Tehnician Suport L2 - Junior ( contract 2 ani)",
+    "company": "AUCHAN ROMÂNIA SA",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:16:00.782Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "suport IT"
+    ],
+    "matchPercentage": 65,
+    "reason": "Tehnician suport IT L2 junior, domeniu IT cu nivel entry potrivit."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165189311-working-student-data-integration-analyst",
+    "title": "Working Student - Data Integration Analyst",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "documentare"
+    ],
+    "matchPercentage": 65,
+    "reason": "Job de analiza/master data care foloseste direct competentele digitale, documentarea si interpretarea critica, la nivel de working student."
+  },
+  {
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
+    "title": "Consultant Fonduri Europene",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.062Z",
+    "status": "scraped",
+    "tags": [
+      "management proiecte",
+      "documentare"
+    ],
+    "matchPercentage": 65,
+    "reason": "Consultant in proiecte europene cu sarcini de elaborare proiect si dosar de finantare, relevant partial pentru managementul de proiecte."
+  },
+  {
+    "url": "https://seniorsoftware.ro/cariere/business-analist-erp",
+    "title": "Business analyst ERP",
+    "company": "SENIOR SOFTWARE AGENCY SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T06:32:55.479Z",
+    "status": "scraped",
+    "tags": [
+      "analiza software",
+      "management proiecte"
+    ],
+    "matchPercentage": 64,
+    "reason": "Business analyst ERP cu analiză de cerințe și documentație funcțională."
+  },
+  {
+    "url": "https://monefy.ro/careers/it-support-specialist",
+    "title": "IT Support Specialist Technology Brașov, Romania Full-time",
     "company": "MONEFY BUSINESS S.R.L.",
     "location": [
       "Brașov",
@@ -454,28 +488,45 @@
     "date": "2026-12-03T17:59:31.957Z",
     "status": "scraped",
     "tags": [
-      "gestionare proiecte",
-      "rapoarte"
+      "competente digitale",
+      "TIC"
     ],
-    "matchPercentage": 62,
-    "reason": "Internship în coordonare și raportare, folosește parțial planificarea proiectelor și redactarea de rapoarte."
+    "matchPercentage": 64,
+    "reason": "Suport IT tehnic și automatizări, domeniu IT potrivit la nivel entry/mid."
   },
   {
-    "url": "https://www.vonconsulting.ro/ro/jobs/pim-administrator-coordinator-product-data-specialist",
-    "title": "PIM administrator/coordinator (Product Data Specialist)",
-    "company": "VON CONSULTING SRL",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165187141-working-student-in-planning-team",
+    "title": "Working Student in Planning Team",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "București",
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "planificare proiecte",
+      "rationament tehnologic"
+    ],
+    "matchPercentage": 63,
+    "reason": "Suport analitic si de planificare intr-o echipa corporate, valorificand planificarea si rationamentul tehnologic la nivel potrivit de student."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165066730-working-student-operations-master-data",
+    "title": "Working Student - Operations Master Data",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.876Z",
+    "date": "2026-12-04T14:35:34.203Z",
     "status": "scraped",
     "tags": [
-      "competente digitale",
-      "documentare electronica"
+      "documentare",
+      "competente digitale"
     ],
-    "matchPercentage": 60,
-    "reason": "Administrare și validare date de produs în sisteme PIM/MDM, rol parțial tehnic cu nivel junior acceptat."
+    "matchPercentage": 62,
+    "reason": "Procesare si documentare de date operationale cu instrumente interne, aliniat competentei digitale si de documentare electronica."
   }
 ]
