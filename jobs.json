@@ -8,31 +8,103 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:21:57.661Z",
-    "status": "scraped",
-    "tags": [
-      "dezvoltare software",
-      "gandire matematică"
-    ],
-    "matchPercentage": 88,
-    "reason": "Rol junior de dezvoltare web .NET pentru studenți/absolvenți IT, cu sarcini directe de programare software."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150104699-working-student-production-it",
-    "title": "Working Student Production IT",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:28:18.525Z",
+    "date": "2026-12-07T18:41:30.104Z",
     "status": "scraped",
     "tags": [
       "competente digitale",
       "rationament tehnologic"
     ],
+    "matchPercentage": 90,
+    "reason": "Dezvoltator software .NET pentru junior/student, potrivire directă pe analiză și dezvoltare software."
+  },
+  {
+    "url": "https://jobs.borgdesign.ro/#pos_2",
+    "title": "Junior Web Developer",
+    "company": "BORG DESIGN SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:41:30.104Z",
+    "status": "scraped",
+    "tags": [
+      "dezvoltare software",
+      "competente digitale"
+    ],
+    "matchPercentage": 88,
+    "reason": "Job junior de dezvoltare web .NET, potrivit direct pentru analiză și dezvoltare software."
+  },
+  {
+    "url": "https://jobs.ropardo.ro/job/junior-bi-developer-transforming-data-into-business-insights-open-for-students/",
+    "title": "Junior BI Developer: Transforming Data into Business Insights - open for students",
+    "company": "ROPARDO SRL",
+    "location": [
+      "Sibiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T17:45:36.886Z",
+    "status": "scraped",
+    "tags": [
+      "analiza software",
+      "gandire matematica"
+    ],
+    "matchPercentage": 88,
+    "reason": "Dezvoltator BI junior pentru studenți, potrivire directă pe analiză de date și software."
+  },
+  {
+    "url": "https://jobs.borgdesign.ro/#pos_7",
+    "title": "Junior Developer AI",
+    "company": "BORG DESIGN SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:41:30.104Z",
+    "status": "scraped",
+    "tags": [
+      "dezvoltare software",
+      "competente digitale"
+    ],
     "matchPercentage": 85,
-    "reason": "Working student în IT Production, sarcini de infrastructură IT și proiecte care folosesc direct competențele digitale, la nivel potrivit."
+    "reason": "Rol junior de dezvoltare software .NET, relevant pentru competențele de analiză și dezvoltare software."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165000670-data-engineer",
+    "title": "Data Engineer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "gandire tehnologica"
+    ],
+    "matchPercentage": 85,
+    "reason": "Data engineering role at intermediate level building data pipelines with Python/PySpark, directly in software development and analysis."
+  },
+  {
+    "url": "https://allcloud.io/careers/co/it-is/ED.57D/bi-developer/",
+    "title": "BI Developer",
+    "company": "ALLCLOUD ROMANIA SRL",
+    "location": [
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T09:37:32Z",
+    "status": "scraped",
+    "tags": [
+      "gandire matematica",
+      "competente digitale"
+    ],
+    "matchPercentage": 82,
+    "reason": "Dezvoltator BI mid-level cu modelare de date si raportare, foloseste direct ratiunea tehnica si competentele digitale."
   },
   {
     "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Junior-Technical-Consultant--Kondor_REQ0526_0037361",
@@ -43,50 +115,66 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:31:44.359Z",
+    "date": "2026-12-07T19:02:28.194Z",
     "status": "scraped",
     "tags": [
       "competente digitale",
-      "rationament tehnologic"
+      "gandire matematica"
     ],
-    "matchPercentage": 85,
-    "reason": "Consultant tehnic junior pentru implementare și configurare software, domeniu IT și nivel junior potrivite."
+    "matchPercentage": 80,
+    "reason": "Consultant tehnic junior pentru implementare software, baze de date si arhitectura de sistem, nivel si domeniu potrivite."
   },
   {
-    "url": "https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Engineering-Support-Advisor_REQ1026_0037504",
-    "title": "Associate Engineering Support Advisor",
-    "company": "FINASTRA ROMANIA S.R.L.",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150104699-working-student-production-it",
+    "title": "Working Student Production IT",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "București",
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "planificare proiecte"
+    ],
+    "matchPercentage": 76,
+    "reason": "Working student in IT de productie cu infrastructura IT si proiecte, potrivit nivelului si domeniului IT."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
+    "title": "Working Student – Technical Project Administration",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:31:44.359Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
-      "competente digitale",
-      "rationament tehnologic"
+      "management proiecte",
+      "planificare proiecte"
+    ],
+    "matchPercentage": 75,
+    "reason": "Administrare de proiecte tehnice la nivel de working student, potrivit pe management de proiecte."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
+    "title": "Working Student Laboratory Support (Electronics Testing)",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "testare",
+      "electronică"
     ],
     "matchPercentage": 72,
-    "reason": "Rol entry-level de suport tehnic software, cu competente tehnice si de rezolvare a problemelor potrivite profilului."
-  },
-  {
-    "url": "https://seniorsoftware.ro/cariere/administrator-it",
-    "title": "Administrator IT",
-    "company": "SENIOR SOFTWARE AGENCY SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T14:51:29.298Z",
-    "status": "scraped",
-    "tags": [
-      "IT",
-      "administrare sisteme"
-    ],
-    "matchPercentage": 65,
-    "reason": "Rol IT de administrare servere/retea/cloud/SQL; partial relevant tehnic pentru un profil de automatica/calculatoare, dar mai degraba sysadmin decat software."
+    "reason": "Working student în suport laborator (testare electronică) se potrivește parțial cu profilul tehnic de automatică/calculatoare și e nivel de student."
   },
   {
     "url": "https://www.artsoft-consult.ro/contact/internship-cv",
@@ -97,13 +185,100 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:35.465Z",
+    "date": "2026-12-07T18:55:42.258Z",
     "status": "scraped",
     "tags": [
       "competente digitale",
-      "TIC"
+      "rationament tehnologic"
+    ],
+    "matchPercentage": 72,
+    "reason": "Internship IT in Cluj-Napoca, nivel de entry-level relevant pentru analiza si dezvoltare software."
+  },
+  {
+    "url": "https://apply.workable.com/j/FACE37AC40",
+    "title": "Manual QA Engineer (Mid-Level)",
+    "company": "SEDONA DIGITAL S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:48:38.083Z",
+    "status": "scraped",
+    "tags": [
+      "interpretare critica",
+      "competente digitale"
+    ],
+    "matchPercentage": 70,
+    "reason": "Testare software manuală la nivel mid, potrivire parțială pe analiză și competențe digitale."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158774179-working-student-support-for-production",
+    "title": "Working Student Support for Production",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "procese",
+      "îmbunătățire"
+    ],
+    "matchPercentage": 68,
+    "reason": "Working student suport pentru producție oferă expunere practică în procese tehnice și îmbunătățiri; nivel potrivit, dar relevanța tehnică directă e moderată."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156804059-it-help-desk-consultant-1st-level-with-german",
+    "title": "IT Help Desk Consultant 1st level with German",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "limbi straine"
+    ],
+    "matchPercentage": 66,
+    "reason": "Suport IT de nivel 1/2 entry-level care foloseste competente digitale, documentare si limba germana."
+  },
+  {
+    "url": "https://careers.metro.digital/job/working-student-intern-digital-transformation-office-change-and-communications-m-f-d-in-schlueterstrasse-5-duesseldorf-jid-35412",
+    "title": "Working Student / Intern, Digital Transformation Office – Change &amp; Communications (m/f/d)",
+    "company": "METRO DIGITAL ROMANIA S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:22:56.421Z",
+    "status": "scraped",
+    "tags": [
+      "comunicare",
+      "proiecte"
     ],
     "matchPercentage": 65,
-    "reason": "Internship la o companie de software din Cluj, nivel potrivit, dar descrierea sumară a sarcinilor reduce certitudinea potrivirii."
+    "reason": "Rol de working student/intern în transformare digitală cu comunicare, coordonare și conținut; nivel potrivit, dar orientarea e mai mult pe comunicare/change decât pe competențe tehnice de dezvoltare."
+  },
+  {
+    "url": "https://cariere.auchan.ro/job/tehnician-suport-l2-junior-contract-2-ani-283321",
+    "title": "Tehnician Suport L2 - Junior ( contract 2 ani)",
+    "company": "AUCHAN ROMÂNIA SA",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:16:06.298Z",
+    "status": "scraped",
+    "tags": [
+      "competente digitale",
+      "gandire tehnologica"
+    ],
+    "matchPercentage": 65,
+    "reason": "Suport IT junior, potrivire parțială pe competențe digitale și tehnice."
   }
 ]
